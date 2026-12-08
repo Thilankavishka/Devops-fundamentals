@@ -1,0 +1,25 @@
+Lesson	Topic
+01	Linux Fundamentals 				Completed
+02	Linux Filesystem & Navigation
+03	Linux Users & Groups
+04	Linux File Permissions & Ownership
+05	Package Management
+06	Processes & Services
+07	Networking & SSH
+08	Logs & System Monitoring
+09	Bash Scripting & Cron Jobs
+10	Practical Linux Project
+
+-----------------------------------------------------
+
+Command	What it tells you
+whoami	    		Current logged-in user
+pwd			Current working directory
+uname -a		Kernel and system information
+cat /etc/os-release	Linux distribution details
+hostname		System hostname
+uptime			How long the system has been running
+free -h			RAM and swap usage
+df -h			Filesystem disk usage
+
+----------------------------------
