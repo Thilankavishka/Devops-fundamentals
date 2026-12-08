@@ -1,6 +1,6 @@
 Lesson	Topic
-01	Linux Fundamentals 				Completed
-02	Linux Filesystem & Navigation
+01	Linux Fundamentals 				                    Completed
+02	Linux Filesystem & Navigation and commands          Completed
 03	Linux Users & Groups
 04	Linux File Permissions & Ownership
 05	Package Management
@@ -56,3 +56,29 @@ rm -r	Remove directories and contents	            rm -r backups/
 rmdir	Remove empty directories	                rmdir empty-folder
 tree	Display directory structure	                tree
 
+tree package
+sudo apt update
+sudo apt install tree
+
+----------------------------------------------------------------------
+
+3.Linux Users & Groups
+
+Command	                                Explanation
+whoami	                    Displays the current logged-in username.
+id	                        Displays your User ID (UID), Group ID (GID), and group memberships.
+groups	                    Displays the groups your current user belongs to.
+who	                        Shows users currently logged into the system.
+users	                    Displays usernames of currently logged-in sessions.
+cat /etc/passwd	Displays    Linux user account records.
+grep thilan /etc/passwd	    Finds the account record for the user thilan.
+getent group sudo	        Displays members of the sudo group.
+getent passwd	            Retrieves user account records from configured account sources.
+getent group	            Retrieves group records from configured account sources.
+
+Important concepts
+- UID: Unique identifier assigned to a user.
+- GID: Identifier of a user's primary group.
+- Root: Linux administrator account with full privileges.
+- sudo: Allows permitted users to execute commands with elevated privileges.
+- Group: Collection of users managed together.
