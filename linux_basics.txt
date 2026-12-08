@@ -22,4 +22,37 @@ uptime			How long the system has been running
 free -h			RAM and swap usage
 df -h			Filesystem disk usage
 
-----------------------------------
+----------------------------------------------------------------------------
+
+1.Linux filesystem structure
+
+Linux uses a single directory tree starting from /, called the root directory.
+
+Important directories:
+Directory	Purpose
+/	Root of the filesystem
+/home	Regular users' home directories
+/root	Root user's home directory
+/etc	System configuration files
+/var	Logs and changing data
+/usr	Applications and utilities
+/tmp	Temporary files
+/dev	Device files
+/proc	Process and kernel information
+/opt	Optional third-party applications
+
+
+----------------------------------------------------------------------------
+
+2. File management commands
+
+Command	Purpose	Example
+cp	Copy files	                                    cp notes.txt backups/
+cp -r	Copy directories recursively	            cp -r scripts backups/
+mv	Move files	                                    mv notes.txt documentation/
+mv	Rename files	                                mv app.py main.py
+rm	Remove files	                                rm notes.txt
+rm -r	Remove directories and contents	            rm -r backups/
+rmdir	Remove empty directories	                rmdir empty-folder
+tree	Display directory structure	                tree
+
